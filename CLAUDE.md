@@ -14,7 +14,7 @@
 ## 开工前（AGENTS §11，缺一项就停在方案，不写代码）
 
 1. 确认授权：任务是 Ready 项，或有维护者/dot 可核实的批准（Issue/PR 上的记录，或维护者在对话中的直接要求，写明时间与原话要点）。授权不明就只给方案。
-2. 读对应 Issue/PR、冻结 spec/验收、`docs/handoff/` 下最新交接文档，以及 main 上生效的 AGENTS/CONTRIBUTING。
+2. 读对应 Issue/PR、冻结 spec/验收、`docs/handoff/` 下最新交接文档，以及 main 上生效的 AGENTS/CONTRIBUTING；再读 #27 最新一条复盘，核对与本任务相关的阻断项（AGENTS §11「开工前先读复盘」），结果写进 claim。
 3. 在 Issue/PR 发 claim 包，字段齐全：实际执行者与 run、授权来源及决策表适用行、冻结 spec/验收、目标/非目标、完整 base SHA、文件/语义锁、依赖、状态责任人、下一步。
 4. 冲突检查：最新远端、其他开放 PR 与 claim 的文件和语义是否重叠；确认一人一实现。有冲突先停，交 dot。
 5. 分支：`feature/<issue号>-<简述>` 或 `fix/<issue号>-<简述>`，从最新 `origin/main` 切。
